@@ -1,0 +1,16 @@
+## 1. Hosting on Heroku (01/21/2019)
+## 2. New account creation, login, and guest/demo login (01/23/2019, 2 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (watchlist & portfolio)
+## 3. Stocks (01/25/2019, 2 days)
+* Users can view a list stocks
+* Users can view a specific stock's details
+* Displays a chart that shows the stock's value over time
+## 4. Watchlist (01/28/2019, 1 day)
+* Logged in users can add/remove stocks to their watchlist
+* These stocks are displayed in a side bar on their dashboard
+## 5. Portfolio (01/30/2019, 2 day)
+* Logged in users can add/edit/delete stocks from their portfolio
+* Displays a chart that shows the portfolio's value over time
+## 6. Production README (02/01/2019, 0.5 days)
