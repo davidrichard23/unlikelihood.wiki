@@ -7,7 +7,7 @@
 * Users can view a list stocks
 * Users can view a specific stock's details
 * Displays a chart that shows the stock's value over time
-## 4. Watchlist (01/28/2019, 1 day)
+## 4. Watches (01/28/2019, 1 day)
 * Logged in users can add/remove stocks to their watchlist
 * These stocks are displayed in a side bar on their dashboard
 ## 5. Portfolio (01/30/2019, 2 day)
