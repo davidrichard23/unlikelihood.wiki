@@ -16,8 +16,6 @@ The following routes, defined in App, will render components between NavBar and 
     * SessionForm
 * /portfolio/new
     * PortfolioForm
-* /portfolio/edit
-    * PortfolioForm
 * /stocks/:name
     * StockShow
 
