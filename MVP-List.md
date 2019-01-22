@@ -11,6 +11,6 @@
 * Logged in users can add/remove stocks to their watchlist
 * These stocks are displayed in a side bar on their dashboard
 ## 5. Portfolio (01/30/2019, 2 day)
-* Logged in users can add/edit/delete stocks from their portfolio
+* Logged in users can add/delete (buy/sell) stocks from their portfolio
 * Displays a chart that shows the portfolio's value over time
 ## 6. Production README (02/01/2019, 0.5 days)
